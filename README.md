@@ -5,6 +5,8 @@ Liens utiles :
 - **Site web :** https://nathan-belhache.github.io/ ;
 - **LinkedIn :** : https://www.linkedin.com/in/nathan-belhache-44218222b/
 
+modification pour pull (à supprimer), test du 16/12/2026
+
 ## Redirections disponibles
 | Page de redirection | Fiche officielle |
 |---|---|
