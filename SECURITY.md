@@ -31,7 +31,7 @@ Compte tenu de la simplicité du projet, les mesures suivantes constituent les p
 - **Développement :** les modifications sont vérifiées avant publication. Aucun secret ne doit être publié dans le dépôt.
 - **Publication :** seule la branche `main` constitue la version de production. Lorsqu'ils sont utilisés, les workflows GitHub Actions disposent uniquement des permissions nécessaires à leur fonctionnement.
 - **Restauration :** l'historique Git permet de retrouver une version antérieure saine en cas de modification malveillante ou d'erreur ;
-- **Gestion des modifications :** toute proposition de modification du dépôt doit faire l'objet d'une Pull Request. Les contributeurs sont invités à utiliser le modèle [`pull_request_template.md`](.github/pull_request_template.md), qui rappelle les vérifications attendues avant intégration. Toute fusion dans `main` reste soumise à l'approbation du mainteneur.
+- **Gestion des modifications :** toute proposition de modification du dépôt doit faire l'objet d'une Pull Request. Les contributeurs sont invités à utiliser le modèle [`pull_request_template.md`](https://github.com/nathan-belhache/nathan-belhache.github.io/blob/main/.github/pull_request_template.md), qui rappelle les vérifications attendues avant intégration. Toute fusion dans `main` reste soumise à l'approbation du mainteneur.
 La sécurité des services tiers dépend également des mesures mises en œuvre par leurs fournisseurs.
 
 ## 4. Versions supportées
